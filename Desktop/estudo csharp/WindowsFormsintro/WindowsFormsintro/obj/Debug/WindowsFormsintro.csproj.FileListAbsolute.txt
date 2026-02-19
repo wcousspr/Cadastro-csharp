@@ -1,0 +1,10 @@
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.csproj.AssemblyReference.cache
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.Form1.resources
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.Properties.Resources.resources
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.csproj.GenerateResource.cache
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.csproj.CoreCompileInputs.cache
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\bin\Debug\WindowsFormsintro.exe.config
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\bin\Debug\WindowsFormsintro.exe
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\bin\Debug\WindowsFormsintro.pdb
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.exe
+C:\Users\mega\Desktop\estudo csharp\WindowsFormsintro\WindowsFormsintro\obj\Debug\WindowsFormsintro.pdb

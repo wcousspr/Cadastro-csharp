@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{950B50E0-7FB9-488E-B1CC-7F9260FCBEA5}|WindowsFormsintro\\WindowsFormsintro.csproj|C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\windowsformsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{950B50E0-7FB9-488E-B1CC-7F9260FCBEA5}|WindowsFormsintro\\WindowsFormsintro.csproj|solutionrelative:windowsformsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{950B50E0-7FB9-488E-B1CC-7F9260FCBEA5}|WindowsFormsintro\\WindowsFormsintro.csproj|c:\\users\\mega\\desktop\\estudo csharp\\windowsformsintro\\windowsformsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{950B50E0-7FB9-488E-B1CC-7F9260FCBEA5}|WindowsFormsintro\\WindowsFormsintro.csproj|solutionrelative:windowsformsintro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{950B50E0-7FB9-488E-B1CC-7F9260FCBEA5}|WindowsFormsintro\\WindowsFormsintro.csproj|C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\windowsformsintro\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{950B50E0-7FB9-488E-B1CC-7F9260FCBEA5}|WindowsFormsintro\\WindowsFormsintro.csproj|solutionrelative:windowsformsintro\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\WindowsFormsintro\\Pessoa.cs",
+              "RelativeDocumentMoniker": "WindowsFormsintro\\Pessoa.cs",
+              "ToolTip": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\WindowsFormsintro\\Pessoa.cs",
+              "RelativeToolTip": "WindowsFormsintro\\Pessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T21:13:38.177Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\WindowsFormsintro\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsintro\\Form1.cs",
+              "ToolTip": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\WindowsFormsintro\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsintro\\Form1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T21:13:37.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\WindowsFormsintro\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsintro\\Form1.cs",
+              "ToolTip": "C:\\Users\\mega\\Desktop\\estudo csharp\\WindowsFormsintro\\WindowsFormsintro\\Form1.cs [Design]",
+              "RelativeToolTip": "WindowsFormsintro\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T21:13:38.178Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
